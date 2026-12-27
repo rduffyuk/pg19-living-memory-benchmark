@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Authored benchmark prose, measurements, sanitized proof outputs, and SVG
+figures in this repository are licensed under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Ryan G. Duffy (Rootweaver)
+ORCID: https://orcid.org/0009-0009-6464-0617
+DOI:   https://doi.org/10.5281/zenodo.25684421
+
+You are free to share and adapt the authored material for any purpose, even
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Third-party / upstream attributions:
+- Upstream LongMemEval dataset and `print_qa_metrics.py` (included verbatim as
+  `proof-bundle/upstream_print_qa_metrics.py`) remain under their respective
+  upstream licences at https://github.com/xiaowu0162/LongMemEval.
+- Proprietary Rootweaver platform implementation source code is not included
+  in this repository (Tier 2 public benchmark proof release).
