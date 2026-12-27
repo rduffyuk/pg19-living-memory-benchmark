@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you cite this benchmark report or proof bundle, please use the metadata below."
+type: report
+title: "Running a 92.6% LongMemEval_S Memory Engine Inside a Single PostgreSQL 19 Container"
+version: "1.0.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25684421"
+license: CC-BY-4.0
+authors:
+  - family-names: Duffy
+    given-names: Ryan G.
+    orcid: "https://orcid.org/0009-0009-6464-0617"
+    affiliation: Rootweaver
+url: "https://rduffy.uk/research/benchmarking/pg19-living-memory/"
+repository-code: "https://github.com/rduffyuk/pg19-living-memory-benchmark"
+keywords:
+  - LongMemEval
+  - PostgreSQL 19
+  - AI agent memory
+  - long-term memory
+  - pgvector
+  - BM25
+  - Apache AGE
+  - Personalized PageRank
+  - bitemporal memory
+  - benchmark
